@@ -1,0 +1,210 @@
+{
+ "whatsapp": null,
+ "email": null,
+ "consult_fee": null,
+ "maps_embed": null,
+ "site_url": "https://neo-smile-dental-thane.vercel.app",
+ "five_star_count": null,
+ "facilities": [],
+ "reviews": [],
+ "slug": "neo-smile-dental-thane",
+ "name": "Neo Smile Dental Clinic",
+ "short_name": "Neo Smile Dental",
+ "brand_mark": "N",
+ "tagline": "Dental Clinic · Thane West",
+ "city": "Thane",
+ "area": "Bhayandarpada, Thane West",
+ "state": "Maharashtra",
+ "pincode": "400615",
+ "address": "Shop No. 10, Vihang Vermont, Near Godrej Emerald, Bhayandarpada, Thane West, Thane, Maharashtra 400615",
+ "landmark": "Near Godrej Emerald, Bhayandarpada",
+ "phone_display": "095713 06833",
+ "phone_tel": "+919571306833",
+ "rating": 5.0,
+ "review_count": 326,
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Neo+Smile+Dental+Clinic+Thane+West",
+ "hours": [
+  {
+   "days": "Monday – Saturday",
+   "time": "10:00 AM – 2:00 PM, 5:00 – 9:00 PM"
+  },
+  {
+   "days": "Sunday",
+   "time": "Closed"
+  }
+ ],
+ "hours_summary": "Mon–Sat 10 AM–2 PM & 5–9 PM · Sun Closed",
+ "open_hours": {
+  "1": [
+   [
+    10,
+    14
+   ],
+   [
+    17,
+    21
+   ]
+  ],
+  "2": [
+   [
+    10,
+    14
+   ],
+   [
+    17,
+    21
+   ]
+  ],
+  "3": [
+   [
+    10,
+    14
+   ],
+   [
+    17,
+    21
+   ]
+  ],
+  "4": [
+   [
+    10,
+    14
+   ],
+   [
+    17,
+    21
+   ]
+  ],
+  "5": [
+   [
+    10,
+    14
+   ],
+   [
+    17,
+    21
+   ]
+  ],
+  "6": [
+   [
+    10,
+    14
+   ],
+   [
+    17,
+    21
+   ]
+  ]
+ },
+ "doctor": {
+  "name": "Dr. Nirmal Rathore",
+  "role": "Prosthodontist & Implantologist",
+  "qualifications": "BDS, MDS (Prosthodontics)",
+  "bio": [
+   "Dr. Nirmal Rathore leads Neo Smile Dental Clinic at Bhayandarpada, Thane West. Her postgraduate specialisation is in prosthodontics — the branch of dentistry concerned with crowns, bridges, dentures and implant-supported replacement of missing teeth.",
+   "Patients reviewing the clinic on Google repeatedly mention patient, step-by-step explanations, including for implant treatment they had earlier been afraid to start."
+  ],
+  "focus": [
+   "Dental Implants",
+   "Crowns & Bridges",
+   "Dentures",
+   "Full-Mouth Rehabilitation"
+  ]
+ },
+ "languages": [],
+ "services_listed": [
+  "dental-implants",
+  "crowns-bridges",
+  "dentures"
+ ],
+ "accent": {
+  "accent": "#0e7c86",
+  "accent_d": "#0a5a62",
+  "accent_soft": "#e2f2f3",
+  "ink": "#0a1e22",
+  "ink_2": "#12333a",
+  "glow": "rgba(14,124,134,.22)"
+ },
+ "images": {
+  "hero": "real-01.jpg",
+  "about": "real-01.jpg",
+  "doctor": "4269361.jpg",
+  "gallery": [
+   "real-01.jpg",
+   "3845624.jpg",
+   "3845125.jpg",
+   "4269361.jpg",
+   "3845189.jpg",
+   "3845548.jpg",
+   "4269370.jpg",
+   "6627562.jpg"
+  ]
+ },
+ "copy": {
+  "hero_lines": [
+   "Specialist-led dentistry in *Thane West*",
+   "for smiles rebuilt to last"
+  ],
+  "hero_sub": "Neo Smile Dental Clinic, near Godrej Emerald at Bhayandarpada, is led by Dr. Nirmal Rathore, an MDS prosthodontist and implantologist — so missing-teeth treatment here is planned by a specialist, not improvised.",
+  "why_intro": "Why patients around Bhayandarpada and Ghodbunder Road choose Neo Smile.",
+  "why_points": [
+   [
+    "MDS specialist in charge",
+    "Your crown, bridge, denture or implant plan is designed by a postgraduate prosthodontist — the speciality built exactly for replacing and rebuilding teeth."
+   ],
+   [
+    "5.0 from 326 Google reviews",
+    "A perfect Google rating across 326 reviews, with patients specifically praising how calmly every step was explained before treatment."
+   ],
+   [
+    "Easy Ghodbunder Road location",
+    "Shop No. 10, Vihang Vermont, near Godrej Emerald — simple to reach from Bhayandarpada, Kasarvadavali and the Ghodbunder Road societies."
+   ],
+   [
+    "Morning and evening hours",
+    "Open Monday to Saturday, 10 AM–2 PM and again 5–9 PM, so appointments fit around work and school."
+   ]
+  ],
+  "about_intro": "A specialist prosthodontics and implant clinic in the heart of Thane West's Ghodbunder Road growth corridor.",
+  "about_paras": [
+   "Neo Smile Dental Clinic sits at Vihang Vermont near Godrej Emerald, Bhayandarpada — a neighbourhood that has grown fast with new residential towers along Ghodbunder Road. The clinic is led by Dr. Nirmal Rathore, whose BDS and MDS (Prosthodontics) training focuses on the long-term replacement of missing and damaged teeth.",
+   "That specialisation shapes the clinic's approach: whether it is a single crown, a bridge, a complete denture or implant-supported teeth, the bite, fit and long-term maintenance are planned before treatment begins, and explained to the patient in plain language.",
+   "The clinic holds a 5.0 rating from 326 Google reviews. It is open Monday to Saturday in morning and evening sessions; Sundays are closed. Call 095713 06833 to book or to confirm treatment costs before you visit."
+  ],
+  "doctor_intro": "Dr. Nirmal Rathore is an MDS prosthodontist and implantologist — patients mention her patient explanations, especially for implant treatment they had feared for years.",
+  "journey_intro": "From first call to final fit, here is how treatment at Neo Smile usually flows.",
+  "reviews_intro": "Neo Smile Dental Clinic is rated 5.0 on Google from 326 reviews. Read the latest patient reviews on Google Maps before you decide.",
+  "location_note": "Find us at Shop No. 10, Vihang Vermont, near Godrej Emerald, Bhayandarpada, Thane West. Tap Directions for the exact route.",
+  "footer_about": "Neo Smile Dental Clinic — specialist prosthodontics, implants, crowns and dentures near Godrej Emerald, Bhayandarpada, Thane West.",
+  "cta_title": "Missing a tooth? Talk to a specialist first.",
+  "cta_sub": "Call Neo Smile Dental Clinic on 095713 06833 — morning and evening appointments, Monday to Saturday.",
+  "seo_title": "Neo Smile Dental Clinic Thane West | Implants, Crowns & Dentures by Dr. Nirmal Rathore",
+  "seo_desc": "Neo Smile Dental Clinic near Godrej Emerald, Bhayandarpada, Thane West. Dr. Nirmal Rathore, MDS prosthodontist & implantologist. Rated 5.0 from 326 Google reviews. Call 095713 06833."
+ },
+ "faqs": [
+  [
+   "Where exactly is Neo Smile Dental Clinic?",
+   "Shop No. 10, Vihang Vermont, near Godrej Emerald, Bhayandarpada, Thane West, Maharashtra 400615. Use the Directions button on this site for turn-by-turn navigation."
+  ],
+  [
+   "Who treats patients at Neo Smile?",
+   "Dr. Nirmal Rathore, BDS, MDS in Prosthodontics — a specialist in crowns, bridges, dentures and implant-supported teeth."
+  ],
+  [
+   "What are the clinic timings?",
+   "Monday to Saturday, 10:00 AM–2:00 PM and 5:00–9:00 PM. The clinic is closed on Sundays."
+  ],
+  [
+   "How do I book an appointment?",
+   "Call 095713 06833 during clinic hours. There is no online booking — a short call confirms your slot and what to bring."
+  ],
+  [
+   "What will my treatment cost?",
+   "Costs depend on the treatment and materials chosen, so the clinic confirms pricing after examining you. Call 095713 06833 for guidance before your visit — no prices are quoted sight-unseen."
+  ],
+  [
+   "Is the clinic rated well?",
+   "Yes — 5.0 stars from 326 Google reviews at the time this page was prepared. Check Google Maps for the latest reviews."
+  ]
+ ]
+}
